@@ -29,7 +29,7 @@ Create a web app for Gangplank Chandler to help organize stuff. Offer something 
 ### possible use cases
 
 - manage user controllable email reminders about events and topics they subscribe to
-- post "verified" events to social media
+- post "verified" events to social media, slack, etc
 
 #### models
 
